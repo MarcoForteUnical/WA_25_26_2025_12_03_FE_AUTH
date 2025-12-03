@@ -1,0 +1,16 @@
+<div class="home-container" style="padding: 20px;">
+  <h2>{{ title }}</h2>
+  <p>Benvenuto nell'applicazione dimostrativa. Questa pagina è **liberamente accessibile** e non richiede l'autenticazione tramite sessione.</p>
+
+  <div style="margin-top: 20px;">
+    <h3>Navigazione</h3>
+    <ul>
+      <li>
+        Vai alla pagina di <a [routerLink]="['/login']">**Login**</a>.
+      </li>
+      <li>
+        Prova ad accedere all'<a [routerLink]="['/private']">**Area Riservata**</a>. Se non sei loggato, l'**AuthGuard** ti reindirizzerà automaticamente alla pagina di Login.
+      </li>
+    </ul>
+  </div>
+</div>
